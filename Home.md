@@ -1,4 +1,4 @@
-[App 修改项目包名](https://github.com/kingsic/Useless/wiki/CocoaPods)
+[App 修改项目包名](https://www.jianshu.com/p/2970d0102f29)
 
 [CocoaPods](https://github.com/kingsic/Useless/wiki/CocoaPods)
 
